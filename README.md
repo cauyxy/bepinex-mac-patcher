@@ -141,6 +141,12 @@ also referenced above in the explanation of why stock BepInEx setup breaks on ma
 
 ---
 
+## License
+
+MIT
+
+---
+
 ## Changes vs. Stock BepInEx
 
 ### `run_bepinex.sh`
